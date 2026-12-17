@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+brainmaster.db
+.brain_secret_key
+.vscode/
